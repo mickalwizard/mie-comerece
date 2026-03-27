@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M UNIQUE SHOP</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+:root {
+  --primary: #4f46e5;
+  --dark: #111827;
+  --light: #f9fafb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--light);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background:white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: black;
+  color:#00b894; 
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--primary);
+}
+
+/* Sections */
+section{
+  padding: 100px;
+  text-align:center;
+ }
+
+ /* Contact */
+form{
+  display:flex;
+  flex-direction:column;
+  width:250px;
+  margin:auto;
+}
+
+input, textarea{
+  margin:9px;
+  padding:8px;
+}
+
+.hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: white;
+  color: var(--primary);
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--dark);
+  color: white;
+}
+
+.products {
+  padding: 50px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.price {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--dark);
+  color: white;
+}
+
+@media(max-width:768px){
+  header{
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>M UNIQUE Shop</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Contact</a>
+    <i class="fa fa-shopping-cart"></i>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero">
+  <h1> Unique one of one Brand Shopping </h1>
+  <p> Best • Responsive • Fast</p>
+  <a href="#" class="btn">Shop Now</a>
+</section>
+
+<section class="products">
+  <h2 style="text-align:center;margin-bottom:30px;">Products on M UNIQUE</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="download.jpg">
+      <div class="card-content">
+        <h3>Sneaker Shoes</h3>
+        <p>Trending Stylish Casual Outdoor Sneakers Shoes For Men Sneakers For Men.</p>
+        <p class="price">Rs.6000</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="rolexes watch.jpg">
+      <div class="card-content">
+        <h3>Watch</h3>
+        <p>Best Rolex Watches Revealed at Watches and Wonders Geneva.</p>
+        <p class="price">Rs.10000</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Iphone14 Pro.webp">
+      <div class="card-content">
+        <h3>Iphone14 Pro</h3>
+        <p>The iPhone 14 Pro is a high-performance smartphone featuring the A16 Bionic chip, a 
+        48MP main camera, and the Dynamic Island interface.</p>
+        <p class="price">Rs.1,50000</p>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="headphone.jpg">
+      <div class="card-content">
+        <h3>HeadPhone</h3>
+        <p>PLEXTONE BT270 Wireless HIFI Headphones Handsfree Bluetooth
+     Headphone Bass Stereo.</p>
+        <p class="price">Rs.5000</p>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2>
+
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Your Message"></textarea>
+    <button>Send</button>
+  </form>
+
+  <p>Email: mickalwizard@gmail.com</p>
+  <p>Phone: 9700130123</p>
+</section>
+
+<footer class="footer">
+  <p>$ 2026 M UNIQUE Shop</p>
+</footer>
+
+</body>
+</html>
